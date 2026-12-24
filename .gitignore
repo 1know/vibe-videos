@@ -1,0 +1,56 @@
+# === Python & Virtual Environments ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Node.js & Remotion (Phase 2 Video Pipeline) ===
+node_modules/
+dist/
+build/
+.remotion/
+video/out/
+video/public/audio/
+npm-debug.log*
+debug.log
+
+# === AI Model Weights & Caches (Never commit multi-GB weights) ===
+models/
+.cache/
+*.ckpt
+*.safetensors
+*.onnx
+*.pth
+*.pt
+*.bin
+
+# === Pipeline Intermediates & Generated Media Outputs ===
+work/
+outputs/
+*.tmp
+*.bak
+
+# === Environment & Secrets ===
+.env
+.env.*
+!.env.example
+
+# === OS & IDE ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# === Raw Media Datasets & Reference Audio Binaries (Excluded for Public Repo) ===
+datasets/
+assets/**/*.wav
+assets/**/*.mp3
+assets/**/*.mp4
+assets/**/*.flac
+assets/**/*.m4a
+

@@ -1,0 +1,24 @@
+{
+  "speaker": "dashu",
+  "ref_audio": "assets/voices/dashu/dashu_ref_10s.wav",
+  "ref_text_file": "assets/voices/dashu/ref_10s_transcript.txt",
+  "language": "Chinese",
+  "pause_ms": 450,
+  "segments": [
+    {
+      "id": "seg-0",
+      "scene": "intro",
+      "text": "欢迎来到 AI 视频自动化实验，你现在听到的这段旁白，是用刚刚从原视频里分离出的人声克隆合成的。"
+    },
+    {
+      "id": "seg-1",
+      "scene": "pipeline",
+      "text": "我们先用多阶段模型剥离了背景音乐与歌声，提取出干净的干声参考片段。"
+    },
+    {
+      "id": "seg-2",
+      "scene": "outro",
+      "text": "接下来，这些音频片段会自动生成时间轴与字幕，直接驱动 Remotion 渲染成完整视频。"
+    }
+  ]
+}

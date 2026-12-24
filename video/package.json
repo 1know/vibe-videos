@@ -1,0 +1,23 @@
+{
+  "name": "vibe-videos-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:timeline": "node scripts/build-audio-timeline.mjs",
+    "dev": "remotion studio",
+    "render": "remotion render VibeVideoDemo ../outputs/video/dashu_demo.mp4",
+    "render:frames": "remotion render VibeVideoDemo out/frames --sequence",
+    "mux": "node scripts/mux-video.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@types/node": "^22.10.0",
+    "@types/react": "19.3.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "speaker_id": "dashu",
+  "language": "Chinese",
+  "voice_style": "低沉磁性男声、情感旁白/口播风格、语速舒缓沉稳",
+  "source_vocals": "D:\\Code\\agy\\vibe-videos\\assets\\voices\\dashu\\dashu_vocals_24k.wav",
+  "clips": [
+    {
+      "file": "D:\\Code\\agy\\vibe-videos\\assets\\voices\\dashu\\dashu_vocals_clean_24k.wav",
+      "start_sec": 1.9,
+      "end_sec": 24.55,
+      "duration_sec": 22.65,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms_dbfs": -14.57,
+      "peak_dbfs": -1.0,
+      "id": "full_clean",
+      "text": "只可惜，我不是玫瑰，也不是月季，我只不过是他生命中的过客，是芸芸众生的普通人。我拦不住要走的风，也抱不住整片天空。从此山与山不碰面，再见容易，再见难。",
+      "usage": "Full clean narration (22.65s) — suitable for long-context cloning / Gemini Voice Replication / dataset archive."
+    },
+    {
+      "file": "D:\\Code\\agy\\vibe-videos\\assets\\voices\\dashu\\dashu_ref_10s.wav",
+      "start_sec": 1.92,
+      "end_sec": 12.15,
+      "duration_sec": 10.23,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms_dbfs": -13.39,
+      "peak_dbfs": -1.0,
+      "id": "ref_primary_10s",
+      "text": "只可惜，我不是玫瑰，也不是月季，我只不过是他生命中的过客，是芸芸众生的普通人。",
+      "usage": "Primary 10.2s zero-shot cloning reference (recommended for Qwen3-TTS / CosyVoice3 / F5-TTS)."
+    },
+    {
+      "file": "D:\\Code\\agy\\vibe-videos\\assets\\voices\\dashu\\dashu_ref_expressive_10s.wav",
+      "start_sec": 6.95,
+      "end_sec": 17.35,
+      "duration_sec": 10.4,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms_dbfs": -13.3,
+      "peak_dbfs": -1.0,
+      "id": "ref_expressive_10s",
+      "text": "我只不过是他生命中的过客，是芸芸众生的普通人。我拦不住要走的风，也抱不住整片天空。",
+      "usage": "Alternative 10.4s expressive reference with richer emotional dynamics."
+    }
+  ]
+}

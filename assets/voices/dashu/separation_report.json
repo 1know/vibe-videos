@@ -1,0 +1,120 @@
+{
+  "input_file": "D:\\Code\\agy\\vibe-videos\\datasets\\sounds\\大树_带BGM.mp4",
+  "clip_name": "dashu",
+  "raw_audio": {
+    "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\00_raw_44k_stereo.wav",
+    "duration_sec": 25.237,
+    "sample_rate": 44100,
+    "channels": 2,
+    "peak_dbfs": 0.0,
+    "rms_dbfs": -12.23
+  },
+  "stages": [
+    {
+      "stage": "vocal_vs_bgm",
+      "model": "vocals_mel_band_roformer.ckpt",
+      "elapsed_sec": 5.22,
+      "selected": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\01_vocal_vs_bgm\\stage1_vocals.wav",
+      "outputs": [
+        {
+          "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\01_vocal_vs_bgm\\00_raw_44k_stereo_(other)_vocals_mel_band_roformer.wav",
+          "duration_sec": 25.237,
+          "sample_rate": 44100,
+          "channels": 2,
+          "peak_dbfs": -7.1,
+          "rms_dbfs": -25.99
+        },
+        {
+          "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\01_vocal_vs_bgm\\00_raw_44k_stereo_(vocals)_vocals_mel_band_roformer.wav",
+          "duration_sec": 25.237,
+          "sample_rate": 44100,
+          "channels": 2,
+          "peak_dbfs": -0.45,
+          "rms_dbfs": -13.51
+        }
+      ]
+    },
+    {
+      "stage": "lead_vs_backing",
+      "model": "mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt",
+      "elapsed_sec": 7.46,
+      "selected": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\02_lead_vs_backing\\stage2_lead.wav",
+      "outputs": [
+        {
+          "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\02_lead_vs_backing\\stage1_vocals_(Instrumental)_mel_band_roformer_karaoke_aufr33_viperx_sdr_10.wav",
+          "duration_sec": 25.237,
+          "sample_rate": 44100,
+          "channels": 2,
+          "peak_dbfs": -13.14,
+          "rms_dbfs": -31.24
+        },
+        {
+          "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\02_lead_vs_backing\\stage1_vocals_(Vocals)_mel_band_roformer_karaoke_aufr33_viperx_sdr_10.wav",
+          "duration_sec": 25.237,
+          "sample_rate": 44100,
+          "channels": 2,
+          "peak_dbfs": -0.45,
+          "rms_dbfs": -13.8
+        }
+      ]
+    },
+    {
+      "stage": "dereverb",
+      "model": "dereverb_mel_band_roformer_anvuew_sdr_19.1729.ckpt",
+      "elapsed_sec": 5.28,
+      "selected": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\03_dereverb\\stage3_dry.wav",
+      "outputs": [
+        {
+          "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\03_dereverb\\stage2_lead_(reverb)_dereverb_mel_band_roformer_anvuew_sdr_19.wav",
+          "duration_sec": 25.237,
+          "sample_rate": 44100,
+          "channels": 2,
+          "peak_dbfs": -41.18,
+          "rms_dbfs": -63.18
+        },
+        {
+          "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\03_dereverb\\stage2_lead_(noreverb)_dereverb_mel_band_roformer_anvuew_sdr_19.wav",
+          "duration_sec": 25.237,
+          "sample_rate": 44100,
+          "channels": 2,
+          "peak_dbfs": -0.45,
+          "rms_dbfs": -13.81
+        }
+      ]
+    }
+  ],
+  "exports": {
+    "vocals_44k": {
+      "file": "D:\\Code\\agy\\vibe-videos\\assets\\voices\\dashu\\dashu_vocals_44k.wav",
+      "duration_sec": 25.237,
+      "sample_rate": 44100,
+      "channels": 1,
+      "peak_dbfs": -1.0,
+      "rms_dbfs": -15.02
+    },
+    "vocals_24k": {
+      "file": "D:\\Code\\agy\\vibe-videos\\assets\\voices\\dashu\\dashu_vocals_24k.wav",
+      "duration_sec": 25.237,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak_dbfs": -1.0,
+      "rms_dbfs": -15.04
+    },
+    "stage1_vocals_24k": {
+      "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\dashu_stage1_vocals_24k.wav",
+      "duration_sec": 25.237,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak_dbfs": -1.0,
+      "rms_dbfs": -14.75
+    },
+    "stage2_lead_24k": {
+      "file": "D:\\Code\\agy\\vibe-videos\\work\\audio\\dashu\\dashu_stage2_lead_24k.wav",
+      "duration_sec": 25.237,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak_dbfs": -1.0,
+      "rms_dbfs": -15.03
+    }
+  }
+}

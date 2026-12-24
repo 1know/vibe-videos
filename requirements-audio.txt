@@ -1,0 +1,15 @@
+# Python 3.12 + NVIDIA RTX 5070 (CUDA 12.8) Audio Pipeline Dependencies
+# 1. Install PyTorch CUDA 12.8 first:
+#    pip install torch==2.11.0+cu128 torchaudio==2.11.0+cu128 torchvision==0.26.0+cu128 --index-url https://download.pytorch.org/whl/cu128
+# 2. Install audio separation & zero-shot voice cloning (use -c constraints-torch.txt so PyPI CPU torch never overwrites CUDA):
+#    pip install -r requirements-audio.txt -c constraints-torch.txt --extra-index-url https://download.pytorch.org/whl/cu128
+
+audio-separator[gpu]>=0.49.0
+audioread>=3.0.1
+soundfile>=0.13.0
+imageio-ffmpeg>=0.6.0
+scipy>=1.14.0
+numpy>=2.0.0
+qwen-tts>=0.1.1
+qwen-asr>=0.0.6
+modelscope>=1.40.0
